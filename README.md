@@ -1,4 +1,4 @@
-# Terraform Lab3 Project
+# Terraform Project
 
 ## Project Overview
 This project provisions a multi-tier AWS infrastructure using Terraform. It demonstrates VPC, public/private subnets, EC2 instances, load balancers, security groups, and remote state management with S3 state locking.
